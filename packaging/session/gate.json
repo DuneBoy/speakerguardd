@@ -252,6 +252,8 @@
       }
     ]
   },
-  "denied_boards": [],
+  "denied_boards": [
+    "k116c"
+  ],
   "board_overrides": {}
 }

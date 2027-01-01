@@ -3606,7 +3606,7 @@ class Gate(Base):
         self.assertEqual(g["units_at_parity"], ["spp3", "lsm2", "atsp", "lsid"])
         self.assertNotIn("qualified", g)
         self.assertNotIn("require_qualified_board", g)
-        self.assertEqual(g["denied_boards"], [])
+        self.assertEqual(g["denied_boards"], ["k116c"])
         self.assertEqual(g["board_overrides"], {})
         self.assertEqual(g["voicing_pre"], {"j316s": True, "j413": True, "j616s": True, "j700": True})
         self.assertFalse(os.path.exists(os.path.join(HERE, "machines.json")))
